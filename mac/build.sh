@@ -21,7 +21,7 @@ cat > "$B/Contents/Info.plist" <<'PL'
 <plist version="1.0"><dict>
 <key>CFBundleName</key><string>Nocturne for Small Paws</string>
 <key>CFBundleExecutable</key><string>Nocturne</string>
-<key>CFBundleIdentifier</key><string>io.github.tjseen.nocturne</string>
+<key>CFBundleIdentifier</key><string>io.github.sinacreates.nocturne</string>
 <key>CFBundleIconFile</key><string>AppIcon</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleShortVersionString</key><string>1.0</string>

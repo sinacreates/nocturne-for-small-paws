@@ -1,8 +1,10 @@
 # Nocturne for Small Paws
 
-A crayon-drawn room where a cat plays the piano for you.
+**A lo-fi cat at a midnight piano, making music in real time, just for you.**
 
-**[Play it in your browser](https://tjseen.github.io/nocturne-for-small-paws/)**
+Crayon walls, one candle, a moon in the window. Press play and stay a while.
+
+**[Play it in your browser](https://sinacreates.github.io/nocturne-for-small-paws/)**
 
 ![The cat at the piano](screenshots/room.png)
 
@@ -28,4 +30,4 @@ bash mac/build.sh
 Meow sound effect by sound_garage.
 
 ## Usage
-© 2026 TJseen. Free to run for your own personal use. Please don't sell or republish it.
+© 2026 sinacreates. Free to run for your own personal use. Please don't sell or republish it.
